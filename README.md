@@ -1,20 +1,70 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+Problem Statement
 
-# Run and deploy your AI Studio app
+Building and deploying a functional website from scratch requires multiple steps: requirement analysis, architecture planning, frontend and backend development, debugging, deployment, and post-deployment improvements. For students, hackathon participants, and early-stage founders, this process is time-consuming, error-prone, and often requires senior-level experience. Existing website builders and AI tools mostly stop at static code generation and lack autonomy, decision-making, and self-correction capabilities.
 
-This contains everything you need to run your app locally.
+ Objective
 
-View your app in AI Studio: https://ai.studio/apps/drive/1LHNFkDgD3JLqRpMJwD62-bOJ7n56Y8P2
+The objective of Auto Site Architect is to build an autonomous AI agent that can independently plan, build, test, deploy, and iteratively improve a full-stack website based on high-level user goals and constraints—without continuous human intervention.
 
-## Run Locally
+🧠 Methodology & System Design
 
-**Prerequisites:**  Node.js
+AutoSite Architect follows a multi-agent autonomous workflow:
 
+Requirement Analyzer Agent
+Interprets the user’s idea, constraints (time, tech stack, deployment platform), and goals.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Architecture Planner Agent
+Designs the folder structure, API routes, frontend-backend interaction, and deployment strategy before writing any code.
+
+Code Generation Agent
+Generates frontend (Vite + Tailwind) and backend (Flask) code aligned with the planned architecture.
+
+Execution & Testing Agent
+Runs the generated application locally, checks build/runtime errors, and captures logs.
+
+Error Diagnosis & Self-Healing Agent
+Automatically analyzes errors, fixes bugs, regenerates faulty code, and re-tests the application.
+
+Deployment Agent
+Prepares deployment configuration (Render/Vercel), sets environment variables, and deploys the application.
+
+Reflection & Improvement Agent
+Post-deployment, the agent evaluates performance and UX, then autonomously improves the website without additional prompts.
+
+This closed-loop architecture enables true autonomy, reflection, and iterative improvement.
+
+Scope of the Solution
+
+Current Scope
+
+Full-stack website generation
+
+Autonomous error detection and correction
+
+Deployment-ready output
+
+Constraint-aware decision making
+
+Versioned improvements with memory
+
+Future Enhancements
+
+Multi-agent collaboration
+
+SEO and accessibility optimization
+
+User behavior-based improvements
+
+Multi-page complex web apps
+
+ Key Differentiators
+
+Self-healing error correction (not just generation)
+
+Constraint-driven reasoning (time, stack, hosting)
+
+Autonomous deployment
+
+Reflection and improvement loop
+
+Transparent reasoning logs for explainability.
